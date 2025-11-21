@@ -1,0 +1,23 @@
+# Example Snowflake connections for ~/.tensorstax/data_connectors.yaml
+data_connectors:
+  - id: my-snowflake-db
+    name: My Snowflake Warehouse
+    type: snowflake
+    database: PRODUCTION_DB  # Optional
+    schema: PUBLIC          # Optional
+    credentials:
+      account: xy12345.us-east-1
+      username: snowflake_user
+      password: your_password_here
+      warehouse: COMPUTE_WH  # Optional
+      role: ANALYST         # Optional
+
+  - id: minimal-connection
+    name: Basic Snowflake Connection
+    type: snowflake
+    # No database or schema specified - can list all databases
+    credentials:
+      account: abc123.us-west-2
+      username: my_user
+      password: my_password
+      # No warehouse or role specified
